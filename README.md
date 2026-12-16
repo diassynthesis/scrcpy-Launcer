@@ -8,7 +8,7 @@ Includes two GUI variants (`PySimpleGUI` and `FreeSimpleGUI`), an interactive me
 - **PySimpleGUI variant (`scrcpy_launcher_PySimpleGUI.py`)**: uses `import PySimpleGUI as sg`
 - **FreeSimpleGUI variant (`scrcpy_launcher_FreeSimpleGUI.py`)**: uses `import FreeSimpleGUI as sg`
 
-![scrcpy Launcher Preview](scrcpy - Launcher-Github.JPG)
+![scrcpy Launcher Preview](scrcpy-Launcher-Github.jpg)
 
 ## Features
 
