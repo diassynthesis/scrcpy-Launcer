@@ -1,6 +1,6 @@
 # scrcpy Launcher (`scrcpy_launcher.py`)
 
-![scrcpy Launcher Preview](scrcpy-Launcher-github.jpg)
+
 
 A lightweight Python GUI launcher for **scrcpy** (all versions) and **ADB**, built to manage device selection, video/audio/window flags, presets, command previews, and console visibility without memorizing long CLI commands.
 
@@ -8,7 +8,7 @@ Includes two GUI variants (`PySimpleGUI` and `FreeSimpleGUI`), an interactive me
 - **PySimpleGUI variant (`scrcpy_launcher_PySimpleGUI.py`)**: uses `import PySimpleGUI as sg`
 - **FreeSimpleGUI variant (`scrcpy_launcher_FreeSimpleGUI.py`)**: uses `import FreeSimpleGUI as sg`
 
-![scrcpy Launcher Preview](scrcpy-Launcher-github.jpg)
+![scrcpy Launcher Preview](scrcpy-Launcher-Github.JPG)
 
 ## Features
 
