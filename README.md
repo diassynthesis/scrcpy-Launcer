@@ -1,5 +1,3 @@
-# scrcpy-Launcer
-A launcher for scrcpy
 # scrcpy Launcher (`scrcpy_launcher.py`)
 
 A lightweight Python GUI launcher for **scrcpy** (all versions) and **ADB**, built to manage device selection, video/audio/window flags, presets, command previews, and console visibility without memorizing long CLI commands.

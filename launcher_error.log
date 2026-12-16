@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "scrcpy_launcher.py", line 186, in <module>
+    main()
+  File "scrcpy_launcher.py", line 172, in main
+    subprocess.Popen(
+  File "F:\Users\Said\AppData\Local\Programs\Python\Python38\lib\subprocess.py", line 808, in __init__
+    errread, errwrite) = self._get_handles(stdin, stdout, stderr)
+  File "F:\Users\Said\AppData\Local\Programs\Python\Python38\lib\subprocess.py", line 1179, in _get_handles
+    c2pwrite = self._make_inheritable(c2pwrite)
+  File "F:\Users\Said\AppData\Local\Programs\Python\Python38\lib\subprocess.py", line 1208, in _make_inheritable
+    h = _winapi.DuplicateHandle(
+OSError: [WinError 6] Descripteur non valide
