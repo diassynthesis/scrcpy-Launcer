@@ -1,5 +1,7 @@
 # scrcpy Launcher (`scrcpy_launcher.py`)
 
+![scrcpy Launcher Preview](scrcpy-Launcher-github.jpg)
+
 A lightweight Python GUI launcher for **scrcpy** (all versions) and **ADB**, built to manage device selection, video/audio/window flags, presets, command previews, and console visibility without memorizing long CLI commands.
 
 Includes two GUI variants (`PySimpleGUI` and `FreeSimpleGUI`), an interactive menu selector (`scrcpy_launcher.py` and `scrcpy_launcher.bat`) supporting direct `pythonw.exe` and PowerShell `Start-Process` launch modes, custom target `scrcpy` working directories, and dynamic window titles detected from `scrcpy.exe --version` (with folder-name fallback and `"scrcpy Launcher"` fallback):
