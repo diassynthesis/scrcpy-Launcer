@@ -1,5 +1,6 @@
 # scrcpy Launcher (`scrcpy_launcher.py`)
 Tired of dealing with the multiple command-line options of scrcpy? Tired of creating multiple .bat files to launch scrcpy? This repo is for you.
+scrcpy "User documentation" - features and configuration options: https://github.com/Genymobile/scrcpy#user-documentation
 
 
 A lightweight Python GUI launcher for **scrcpy** (all versions) and **ADB**, built to manage device selection, video/audio/window flags, presets, command previews, and console visibility without memorizing long CLI commands.
